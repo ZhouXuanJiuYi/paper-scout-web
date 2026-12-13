@@ -679722,5 +679722,553 @@ window.PAPER_DATA = {
         "included": false
       }
     ]
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "generated": "2026-12-14 07:32",
+    "lookback_days": 2.0,
+    "total": 28,
+    "included": 0,
+    "has_raw": true,
+    "fetch_status": {
+      "arxiv:cond-mat.supr-con": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.str-el": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mes-hall": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mtrl-sci": {
+        "count": 0,
+        "error": null
+      },
+      "Nature": {
+        "count": 1,
+        "error": null
+      },
+      "Science": {
+        "count": 0,
+        "error": null
+      },
+      "Science (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "Science Advances (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "PNAS": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Materials": {
+        "count": 0,
+        "error": null
+      },
+      "npj Quantum Mater.": {
+        "count": 0,
+        "error": null
+      },
+      "Communications Physics": {
+        "count": 1,
+        "error": null
+      },
+      "PRL": {
+        "count": 0,
+        "error": null
+      },
+      "PRB": {
+        "count": 0,
+        "error": null
+      },
+      "PRX": {
+        "count": 0,
+        "error": null
+      },
+      "Physical Review Research": {
+        "count": 0,
+        "error": null
+      },
+      "Reviews of Modern Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Communications": {
+        "count": 8,
+        "error": null
+      },
+      "Small": {
+        "count": 0,
+        "error": null
+      },
+      "Nano Letters": {
+        "count": 6,
+        "error": null
+      },
+      "ACS Nano": {
+        "count": 12,
+        "error": null
+      }
+    },
+    "papers": [
+      {
+        "title": "US lawmakers block controversial White House science overhaul",
+        "authors": "Dan Garisto",
+        "url": "https://www.nature.com/articles/d41586-026-04068-x",
+        "source": "Nature",
+        "published": "2026-12-12",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1a7a9ab5-075d-4876-92b7-4",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Double-bracket algorithmic cooling",
+        "authors": "Mohammed Alghadeer, Khanh Uyen Giang, Shuxiang Cao, Simone D. Fasciati, Michele Piscitelli, Nelly Ng, Peter J. Leek, Marek Gluza, Mustafa Bakr",
+        "url": "https://www.nature.com/articles/s42005-026-02952-6",
+        "source": "Communications Physics",
+        "published": "2026-12-12",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 525690b5-9956-4d4d-8344-1",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Scalable quantum sensing with robust multiparticle plasmonic systems",
+        "authors": "Jannatul Ferdous, Riley B. Dawkins, Cameron Bachar, Mingyuan Hong, Yang Mu, Khadijatu N. Alhassan, Chenglong You, Kevin M. McPeak, Omar S. Magaña-Loaiza",
+        "url": "https://www.nature.com/articles/s41467-026-79931-6",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: dcb496e9-ed5a-4e35-8844-3",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Diversified cropping systems substantially increase staple crop yields with context-dependent benefits: a global meta-analysis",
+        "authors": "Pan Jiang, Yi Cheng, Jinmeng Hu, Yao Liu, Yizhe Wang, Junru Li, Mukedaisi Mahemuti, Yuping Zhang, Junjie Guo, Nyumah Fallah, Yuhan Luo, Changjian Li, Guixian Xie, Chaolin Liao, Jianglin Zhang, Xiangmi",
+        "url": "https://www.nature.com/articles/s41467-026-80236-x",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5c965338-a8a5-4888-9ffb-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors",
+        "authors": "Byron S. K. Chan, Bingzi Dong, Majd George, Juwell Wu, Birol Ay, Daniel J. Brooks, Mary L. Bouxsein, Benjamin Z. Leder, Garyfallia Papaioannou, Karin Gustafsson, David T. Scadden, Takashi Nagasawa, He",
+        "url": "https://www.nature.com/articles/s41467-026-79870-2",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e21b6468-a792-4417-8abc-7",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
+        "authors": "Jordan A. Byrne, Hema M. Swasthi, Longhua Hu, Christopher A. Azaldegui, Rachelle M. Baumann, Jian Liu, Anthony G. Vecchiarelli",
+        "url": "https://www.nature.com/articles/s41467-026-80323-z",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a62e8305-f203-406f-b840-0",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin",
+        "authors": "Lena Artner-Gent, Regina Jin, Dana Krauß, Karoline Strobl, Joana Séneca, Petra Pjevac, Bela Hausmann, Tatiana Chontorotzea, Jörg Klufa, Philipp Novoszel, Martin Holcmann, Ana Elena Aguilar González, J",
+        "url": "https://www.nature.com/articles/s41467-026-80187-3",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5efca5aa-05b8-4d41-b184-4",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+        "authors": "Hiromu Kakizawa, Hiroaki Itoh, Naoki Kishimoto, Tae Yasutake, Kotaro Biwa, Shogo Misumi, Masayuki Inoue",
+        "url": "https://www.nature.com/articles/s41467-026-80222-3",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 50893fe7-b459-4ed4-aeca-2",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB",
+        "authors": "Morgane Boone, Udit Dalwadi, Aniliese Deal, Ping Jun Zhu, Tristan I. Croll, Maya Yamazaki, Kimberly Prescott, Renato Minopoli, Isabella Biscocho, Junhua Wang, D. John Lee, Christopher P. Arthur, Thoma",
+        "url": "https://www.nature.com/articles/s41467-026-80130-6",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c13d9a2a-449d-4dfb-a97a-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence",
+        "authors": "Tianyu Pan, Weixia Liu, Shangkun Jin, Xinxue Li, Dan Zhu, Wenjie Ding, Xin Shen, Zesheng Rui, Lu He, Qi Mou, Yan Hu, Zhiyuan Zhang, Ziji Liu, Tianzhen Zhang",
+        "url": "https://www.nature.com/articles/s41467-026-80771-7",
+        "source": "Nature Communications",
+        "published": "2026-12-13",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d2516fa9-03dd-4e28-a7a4-c",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Magnetic Field-Resilient Superconducting Platinum Iridium Germanosilicide for Proximitizing a Buried Germanium Quantum Well",
+        "authors": "Praveen Viswanathan, Erik Lemmens Sjöstrand, Davide Costa, Marinus Fischer, Athique Ahmed, Sara Martí‐Sánchez, Lucas E. A. Stehouwer, Jordi Arbiol, Anasua Chatterjee, Giordano Scappucci, Karina Hudson",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04077",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 81471936-27d9-41e5-9762-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Atomically Dispersed NiO x -Decorated Rh Metallenes for CO-Tolerant Hydrogen Oxidation Electrocatalysis",
+        "authors": "Yu Qiu, Qiwen Su, Zhipeng Feng, Dongxu Jiao, Jiandong Wu, Ming Gong, Xiao Dan Zhao, Xin Ge, Wei Zhang, Lei Zhang, David Joseph Singh, Jinchang Fan, Xiaoqiang Cui",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05619",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f1e71f3b-ac85-4713-bdc6-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Three-Dimensional Electron Diffraction Analysis of Nanoscale Lunar Regolith from the Chang’e-5 and Chang’e-6 Missions",
+        "authors": "Tianhao Niu, Xiaoyu Liu, Yiding Liu, Tianyi Jia, Bing Shen, Junliang Sun",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c03439",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4d385214-6df3-49c2-ae45-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Oxygen-Responsive Pd Dopants in RuO2 Enable Dynamic Oxygen Buffering for Stable Acidic Water Oxidation",
+        "authors": "Xue Qing Chen, Miao Yu Lin, Song Ru Fang, Kai Wen Xiao, Huai Qin Fu, Haiyang Yuan, Peng Fei Liu, Yu Hou, Hua Gui Yang",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05063",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bf789321-080a-4000-9c15-5",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Realizing All-Momentum Spin Splitting with a Switchable Spin Orientation in Conventional Antiferromagnets via Alternating Interfacial Potentials",
+        "authors": "Jinyu Bu, Wenhua Zhang, Xingxing Li",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05107",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2432226c-190e-4ab4-958e-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Multimode Optical Logic and Information Encoding Enabled by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces",
+        "authors": "Mimi Zhou, Haoxuan He, Zhang Xia Guo, Jie Liu, Lulu wang, Hong Xiang, Shaojun You, DeZhuan Han",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05037",
+        "source": "Nano Letters",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d80c8b78-14ca-42bb-be74-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Dynamic Ensembles of Phosphine-Stabilized Gold Nanoclusters",
+        "authors": "Caitlin A. McCandler, Disha Sanwal, Jutta Rogal",
+        "url": "https://doi.org/10.1021/acsnano.6c19834",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d38fc633-974d-40ae-86d8-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets",
+        "authors": "Qi Liang, Baowei Zhang, Xiaoyu Guo, Minghua Liu, Liberato Manna, Siyu Lu",
+        "url": "https://doi.org/10.1021/acsnano.6c11412",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b13172ca-af0e-40bf-84ca-3",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Structurally Tunable Pesticide Nanocapsules with Appropriate Delivery Profiles for Efficient Plant Protection by Shell Architecture Programming Strategy",
+        "authors": "Qing Guo, Xiaohan Meng, Yuqi Huang, Weiyao Yan, Xiaohong Zhang, Jianhua Xiao, Shijie Liu, Bingjia Chen, Lanqi Chen, Mingyang Cai, Jianqiang Li, Gang Tang, Yongsong Cao",
+        "url": "https://doi.org/10.1021/acsnano.6c14828",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2eecb13d-d3d1-48be-88e5-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries",
+        "authors": "Qingrong Huang, Xiaodong Zhang, Xiaowei Lv, Zhengqiang Hu, Shanshan Ma, Zhongsheng Dai, Ersha Fan, Renjie Chen, Haitao Gu, Li Li",
+        "url": "https://doi.org/10.1021/acsnano.6c16943",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1ee9db48-59c6-456d-9f0a-b",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "A Lung-Targeted Selenium Nanodot across the Pulmonary Capillary Barrier Restores Glutathione Peroxidase 4 and Attenuates Idiopathic Pulmonary Fibrosis",
+        "authors": "Wensheng Chen, Yuntao Zhang, Ying Hong, Mengni Chen, Qiong Huang, Keyi Liu, Kelong Ai",
+        "url": "https://doi.org/10.1021/acsnano.6c07843",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fea14c06-9560-4dbe-b10c-3",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Engineering Fluorinated Channels with High Polarity in Metal–Organic Frameworks Toward Ultra-Stable Lithium Metal Batteries",
+        "authors": "Shaowei Li, Ziang Ren, Ke Yue, Jiale Zheng, Chenglong Li, Yiqun Wu, Tianyi Shen, Yao Wang, Peng Shi, Shihui Zou, Yujing Liu, Jianwei Nai, Jianmin Luo, Xinyong Tao, Huadong Yuan",
+        "url": "https://doi.org/10.1021/acsnano.6c16522",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b9799246-ccde-41be-90dd-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "One-Step Fluorination Synthesis with Confined Lattice O–F Substitution to Unlock Efficient and Durable Conversion Reactions under Harsh Conditions",
+        "authors": "Keyi Chen, Bitao Zeng, Meng Lei, Xianhui Nie, Runyuan Cao, Chilin Li",
+        "url": "https://doi.org/10.1021/acsnano.6c16931",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 8fc18b1d-8b78-460a-b85c-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Atherosclerotic Plaque-Guided Extracellular Vesicle miRNAs for Early Acute Coronary Syndrome Diagnosis",
+        "authors": "Xiaoqin Hong, Ze Yu, Xisuo Su, Huilan Jia, Hang Zhang, Rui Deng, Yan Liang, Zhaowei Zhang, Yongchun Wei, Ying Jiang, Cai Zhang, Jinghui Du, Xin Chen, MingMin Li, Dingbin Liu",
+        "url": "https://doi.org/10.1021/acsnano.6c17468",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6dfe0b37-fbb5-43bf-a5b2-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Amplifying Chirality-Induced Spin Selectivity in Quantum Dots through Lanthanide Doping",
+        "authors": "Elizabeth Shiby, Susheng Tan, Brian P. Bloom, David H. Waldeck",
+        "url": "https://doi.org/10.1021/acsnano.6c16580",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1c237136-c00c-42da-b752-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Dipole Engineering Enables Barrier-Free n- and p-Type Contacts for 2D Electronics",
+        "authors": "Chuyao Chen, Jialin Yang, Shengli Zhang, Lain‐Jong Li, Haibo Zeng",
+        "url": "https://doi.org/10.1021/acsnano.6c15577",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e8ceffa8-6712-4d96-a680-2",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Integrating Synthesis and Sequencing in a Microfluidic Roll-in-a-Cassette for DNA Data Storage",
+        "authors": "Longbin Zi, Jialin Shao, Jiankai Li, Xingyu Jiang",
+        "url": "https://doi.org/10.1021/acsnano.6c08124",
+        "source": "ACS Nano",
+        "published": "2026-12-11",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 54bc6bc5-177b-4165-8d57-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles",
+        "authors": "Tingting Zhang, Xueyan Zhen, Lanlan Jia, Yue Lin, Yuxin Chen, Min Li, Shurui Ma, Renyue Zhou, Huai‐Song Wang, Xiaoyu Xie",
+        "url": "https://doi.org/10.1021/acsnano.6c14356",
+        "source": "ACS Nano",
+        "published": "2026-12-12",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 87ac4b05-cdd1-4ec9-8bb3-d",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      }
+    ]
   }
 };
