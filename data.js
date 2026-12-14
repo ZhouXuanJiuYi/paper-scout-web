@@ -680270,5 +680270,393 @@ window.PAPER_DATA = {
         "included": false
       }
     ]
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "generated": "2026-12-15 07:32",
+    "lookback_days": 2.0,
+    "total": 18,
+    "included": 0,
+    "has_raw": true,
+    "fetch_status": {
+      "arxiv:cond-mat.supr-con": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.str-el": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mes-hall": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mtrl-sci": {
+        "count": 0,
+        "error": null
+      },
+      "Nature": {
+        "count": 8,
+        "error": null
+      },
+      "Science": {
+        "count": 0,
+        "error": null
+      },
+      "Science (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "Science Advances (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "PNAS": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Materials": {
+        "count": 1,
+        "error": null
+      },
+      "npj Quantum Mater.": {
+        "count": 0,
+        "error": null
+      },
+      "Communications Physics": {
+        "count": 1,
+        "error": null
+      },
+      "PRL": {
+        "count": 0,
+        "error": null
+      },
+      "PRB": {
+        "count": 0,
+        "error": null
+      },
+      "PRX": {
+        "count": 0,
+        "error": null
+      },
+      "Physical Review Research": {
+        "count": 1,
+        "error": null
+      },
+      "Reviews of Modern Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Communications": {
+        "count": 5,
+        "error": null
+      },
+      "Small": {
+        "count": 1,
+        "error": null
+      },
+      "Nano Letters": {
+        "count": 0,
+        "error": null
+      },
+      "ACS Nano": {
+        "count": 1,
+        "error": null
+      }
+    },
+    "papers": [
+      {
+        "title": "Is mathematics solved? How AI took over a field in four years",
+        "authors": "Elizabeth Gibney",
+        "url": "https://www.nature.com/articles/d41586-026-04090-z",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a872871f-0683-4e5a-b539-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "How the G20 can support disaster resilience",
+        "authors": "Hussam Mahmoud",
+        "url": "https://www.nature.com/articles/d41586-026-04039-2",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fb1d7a13-b9e5-4b52-bda2-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "The best science images of 2026 — Nature’s picks",
+        "authors": "Emma Stoye",
+        "url": "https://www.nature.com/articles/d41586-026-03984-2",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7b8da7a0-b366-4728-9b67-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+        "authors": "Davide Castelvecchi",
+        "url": "https://www.nature.com/articles/d41586-026-04079-8",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3cd2d3e5-db08-43b5-b5de-0",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Eat, shoot or leave: how should we handle invasive species?",
+        "authors": "Dolly Jørgensen",
+        "url": "https://www.nature.com/articles/d41586-026-04037-4",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 221a3329-18ab-47d9-9c52-2",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
+        "authors": "Leslie Berlin",
+        "url": "https://www.nature.com/articles/d41586-026-04038-3",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b07caaa5-2577-46c4-ae19-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+        "authors": "William Moss",
+        "url": "https://www.nature.com/articles/d41586-026-04033-8",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 952801cd-fc4f-4bb6-b62e-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+        "authors": "Olivier Pourret, Elodie Pourret",
+        "url": "https://www.nature.com/articles/d41586-026-03458-5",
+        "source": "Nature",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 109d08ca-3176-491a-a9bc-1",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Low-energy in-memory computing with high-resistance and low-current memristor arrays",
+        "authors": "Yichun Xu, Wenhao Song, Zixu Wang, Zihan Wang, Tong Wang, Byeongsoo Kang, Davide Rossetti, Murat Pamuk, Krishnamurthy Mahalingam, Cynthia Bowers, Chuqiao Shi, Seung Ju Kim, Ruoyu Zhao, Ye Zhuo, Han-Ti",
+        "url": "https://www.nature.com/articles/s41563-026-02821-1",
+        "source": "Nature Materials",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 10e74a0a-198c-4ae8-831d-5",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Solidification of two fluids of opposite Clapeyron slope in an isochoric chamber",
+        "authors": "Boris Rubinsky",
+        "url": "https://www.nature.com/articles/s42005-026-03006-7",
+        "source": "Communications Physics",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 93c44481-5af7-47cf-84d0-3",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Noise-induced escape and nonlinear-damping stabilization in a parity-time dimer",
+        "authors": "Richelle Jade L. Tuquero, Kilian Seibold, and Oded Zilberberg",
+        "url": "http://link.aps.org/doi/10.1103/nmhm-p7hv",
+        "source": "Physical Review Research",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": true,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4b16aa5b-dc16-4c26-828d-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Emergent directedness in social contagion",
+        "authors": "Fabian Tschofenig, Douglas Guilbeault",
+        "url": "https://www.nature.com/articles/s41467-026-79967-8",
+        "source": "Nature Communications",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 82427191-a00a-414f-b377-d",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management",
+        "authors": "Qingqing Song, Liwei Liu, Lin Chen, Xinxin Tuo, Mingyan Wang, Gaoming Hu, Mao Fu, W. M. Wishwajith W. Kandegama, Zhibing Wu, Xiang Zhou, Song Yang",
+        "url": "https://www.nature.com/articles/s41467-026-80057-y",
+        "source": "Nature Communications",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6a99b083-cbc5-4d25-a12d-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women",
+        "authors": "Min Gong, Jia Xu, Li Chen, Qian Yang, Eunice Sim, Karen Mei Ling Tan, Stacy Xu, Mya Thway Tint, Suresh Anand Sadananthan, Navin Michael, Sartaj Ahmad Mir, Weiping Han, Michael J. Meaney, Jerry Kok Yen",
+        "url": "https://www.nature.com/articles/s41467-026-80036-3",
+        "source": "Nature Communications",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 16041b5d-d061-4c8e-a4bd-b",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system",
+        "authors": "Laura J. Hoodless, Patricia Bispo, Elena MD Collins, Karl Baldacchino, Franziska Auer, Tim Czopka",
+        "url": "https://www.nature.com/articles/s41467-026-79875-x",
+        "source": "Nature Communications",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 67e62a4b-9f64-4d9b-9cc3-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Protonic thermoelectric effect of superionic H2O and magnetic field generation in Uranus and Neptune",
+        "authors": "Daohong Liu, Wei Zhang, Yu He, Xinzhuan Guo, Chuanyu Zhang, Yang Sun",
+        "url": "https://www.nature.com/articles/s41467-026-80712-4",
+        "source": "Nature Communications",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 79e27986-a69e-4bb7-974d-2",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Live‐Cell Multimodal Cytoskeletal Motion Sensing via Actin‐Associated Nanodiamonds",
+        "authors": "Takuya Genjo, \nTamami Yanagi, \nKiichi Kaminaga, \nRyuji Igarashi",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76875?af=R",
+        "source": "Small",
+        "published": "2026-12-14",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 37783615-ff24-4b1a-8756-4",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles",
+        "authors": "Tingting Zhang, Xueyan Zhen, Lanlan Jia, Yue Lin, Yuxin Chen, Min Li, Shurui Ma, Renyue Zhou, Huai‐Song Wang, Xiaoyu Xie",
+        "url": "https://doi.org/10.1021/acsnano.6c14356",
+        "source": "ACS Nano",
+        "published": "2026-12-12",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: dd6c053a-66d3-4e2e-a9a5-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      }
+    ]
   }
 };
