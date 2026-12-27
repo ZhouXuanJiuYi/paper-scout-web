@@ -722240,5 +722240,461 @@ window.PAPER_DATA = {
         "included": false
       }
     ]
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "generated": "2026-12-27 12:26",
+    "lookback_days": 2.0,
+    "total": 22,
+    "included": 0,
+    "has_raw": true,
+    "fetch_status": {
+      "arxiv:cond-mat.supr-con": {
+        "count": 0,
+        "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acond-mat.supr-con&start=0&max_results=150&sortBy=submittedDate&sortOrder=descending (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation o",
+        "rss_error": "HTTPSConnectionPool(host='rss.arxiv.org', port=443): Max retries exceeded with url: /rss/cond-mat.supr-con (Caused by ProxyError('Cannot connect to proxy.', ConnectionResetError(54, 'Connection reset "
+      },
+      "arxiv:cond-mat.str-el": {
+        "count": 0,
+        "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acond-mat.str-el&start=0&max_results=150&sortBy=submittedDate&sortOrder=descending (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
+        "rss_error": "HTTPSConnectionPool(host='rss.arxiv.org', port=443): Max retries exceeded with url: /rss/cond-mat.str-el (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violati"
+      },
+      "arxiv:cond-mat.mes-hall": {
+        "count": 0,
+        "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acond-mat.mes-hall&start=0&max_results=150&sortBy=submittedDate&sortOrder=descending (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation o",
+        "rss_fallback": true
+      },
+      "arxiv:cond-mat.mtrl-sci": {
+        "count": 0,
+        "error": "429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mtrl-sci&start=0&max_results=150&sortBy=submittedDate&sortOrder=descending",
+        "rss_fallback": true
+      },
+      "Nature": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/rss/current"
+      },
+      "Science": {
+        "count": 0,
+        "error": null
+      },
+      "Science (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "Science Advances (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "PNAS": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Physics": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nphys/rss/current"
+      },
+      "Nature Materials": {
+        "count": 0,
+        "error": "HTTPSConnectionPool(host='feeds.nature.com', port=443): Max retries exceeded with url: /nmat/rss/current (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))"
+      },
+      "npj Quantum Mater.": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/npjquantmats/rss/current"
+      },
+      "Communications Physics": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/commsphys/rss/current"
+      },
+      "PRL": {
+        "count": 0,
+        "error": null
+      },
+      "PRB": {
+        "count": 0,
+        "error": null
+      },
+      "PRX": {
+        "count": 0,
+        "error": null
+      },
+      "Physical Review Research": {
+        "count": 0,
+        "error": null
+      },
+      "Reviews of Modern Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Communications": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/ncomms/rss/current"
+      },
+      "Small": {
+        "count": 0,
+        "error": null
+      },
+      "Nano Letters": {
+        "count": 10,
+        "error": null
+      },
+      "ACS Nano": {
+        "count": 12,
+        "error": null
+      }
+    },
+    "papers": [
+      {
+        "title": "3D Trapping of a Meta-Atom in an Intensity Minimum",
+        "authors": "Bin Lu, Adeel Afridi, Nadine Meyer, Romain Quidant",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04101",
+        "source": "Nano Letters",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ab34fd24-0817-44ec-a21a-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Picojoule-Energy Mott Neural Encoder with Enhanced Sensitivity for High-Fidelity Neuromorphic Processing",
+        "authors": "Yang Wu, Qi Wei, Yongsheng Huang, Xiao Tan, Lirou Su, Junfeng Zhang, Beibei Huang, Jiaying Chen, Ning Mao, Xue Shang, Xinyu Zhang, Mingkun Xu, Dian Huang, Shengzhong Feng, Yishu Zhang, Shuai Zhong",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05438",
+        "source": "Nano Letters",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 85c4779a-feba-472e-ba42-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Ethylenediamine Engineering of CdS Promotes Water-Mediated Proton Transfer for Alkaline Photocatalytic H2O2 Production",
+        "authors": "Longman Deng, Xinyu Tong, Qiwen Su, Jing Leng, Minghua Xu, Chunsheng Ding, Jishuo Li, Xiaowen Ruan, Xiaoqiang Cui",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05659",
+        "source": "Nano Letters",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3cd09813-b344-42d7-a02a-7",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Biofunctional Nanofibrous Microparticles with Controlled Geometry for Tissue Regeneration and Modeling",
+        "authors": "Donghee Lee, Simran Kaur Rainu, Huy Quang Tran, Alejandra Patino-Guerrero, Wuqiang Zhu, Amy C. Killeen, Richard A. Reinhardt, Jingwei Xie",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05615",
+        "source": "Nano Letters",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 62d0092d-72e8-4c0a-ac95-3",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Turing-like Patterns Enable High Conductivity in Ultrasmall Antimony-Doped Tin Oxide Nanoparticles",
+        "authors": "Zhao Zhen-sheng, Yujie Di, Chong Zhang, Jinhui Zhang, Xianbing Miao, Ying Wu, Shiming Zhou",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04731",
+        "source": "Nano Letters",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9e1586c4-06ca-4065-b5d5-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Ultrafast Energy Transfer and Anomalous Charge Transfer in WS2/hBN/MoS2 Heterostructures",
+        "authors": "Bingyan Ren, Kaixuan Zhang, Qian He, Yubo Tian, Miao‐Ling Lin, Lei Gao, Zehua Hu, Ping‐Heng Tan, Weijie Zhao",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05320",
+        "source": "Nano Letters",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 71c97e76-c147-4147-9374-d",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "High-β Single-Mode Nanolaser Based on Topological Corner-State Optical Molecule",
+        "authors": "Zhikai Ma, Hancong Li, Xiqing Chen, Yuxin Li, Xiangzhi Li, Hanqing Liu, Haiqiao Ni, Zhichuan Niu, Xiulai Xu",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04926",
+        "source": "Nano Letters",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0987bff3-0f9e-4b22-96c2-0",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Multiscale Microrheology Reveals Mechanical Incompatibility between a Neural Scaffold and Spinal Cord Tissue",
+        "authors": "Zhuo Chang, Xian-Jun Wu, Guang‐Kui Xu",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05361",
+        "source": "Nano Letters",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9eba4aa6-6404-4a86-a039-5",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Correlating Optical and Microscopic Purity for Ultraclean Single-Chirality Carbon Nanotube with Perfect van der Waals Spacing",
+        "authors": "Lingfeng Wang, Yicheng Ma, Tianyu Wang, Zhirui Liu, Dachuan Shi, Bill Herve Nduwarugira, Chunxia Yang, Qi Zhang, Yongjia Zheng, Kazuhiro Yanagi, Yuhei Miyauchi, Shigeo Maruyama, Rong Xiang",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05576",
+        "source": "Nano Letters",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 12cc255d-3ee3-4336-973f-1",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Single-Molecule Conductance as a Probe of N- Heterocyclic Carbene-Gold Interfacial Chemistry",
+        "authors": "Jazmine Prana, Allison P. Forsberg, Enrique Montes, Sandugash Yergeshbayeva, Héctor Vázquez, Richard L. Brutchey, Michael S. Inkpen",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05635",
+        "source": "Nano Letters",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bafbf92e-7efa-40ad-a0fc-9",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Electrically Tunable Selectivity Enhancement Overcomes the Permeability-Selectivity Trade-Off in Two-Dimensional Nanofluidic Channels",
+        "authors": "Wanqi Zhou, Wanlin Guo, Hu Qiu",
+        "url": "https://doi.org/10.1021/acsnano.6c19120",
+        "source": "ACS Nano",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5f161c1d-3970-49d9-bbb6-2",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Interpretable Bayesian Workflow for Accelerated Chemical Vapor Deposition Growth of Ferromagnetic CrTe Nanowires",
+        "authors": "Jun Wen Ng, Jiefu Yang, Yuhao Lu, Chao Zhu, Yao Wu, Bijun Tang, Zheng Liu",
+        "url": "https://doi.org/10.1021/acsnano.6c15677",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bf3779da-b4f2-452c-9469-7",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "A Pathologically Adaptive Conductive Microneedle Patch for Simultaneous Revascularization and Electrophysiological Restoration in Myocardial Infarction Therapy",
+        "authors": "Jing Hong, Cihang Guo, Zhen Zhou, Tong Zhang, Yongkang Zhang, Ke‐Qiong Deng, Di Fan, Zhibing Lu, Wei‐Hai Chen, Huanhuan Cai",
+        "url": "https://doi.org/10.1021/acsnano.6c13946",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: cc0f4da1-c8a0-4891-9365-0",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Coupling Superconducting Vortex Dynamics to Molecular Spin States in a Hybrid Quantum Material",
+        "authors": "Marta Albanesi, Niccolò Giaconi, Brunetto Cortigiani, Andrea Cornia, Andréa Caneschi, Mauro Perfetti, Alessandro Vindigni, Philippe Sainctavit, Philippe Ohresser, Edwige Otero, Ilaria Pallecchi, Gianr",
+        "url": "https://doi.org/10.1021/acsnano.6c16426",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 790565c8-c41a-4ed9-975b-b",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Centimeter-Scale Hierarchical Helices from 3D Self-Assembly of Semiconductor Nanoclusters",
+        "authors": "Qiangsheng Chen, Baowei Zhang, Siyu Lu",
+        "url": "https://doi.org/10.1021/acsnano.6c19396",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6b38fea7-dc9b-493a-ad11-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Ultrasound-Activated Bioengineered Microbubbles Enable In Situ Vaccination for Photoimmunotherapy of Hepatocellular Carcinoma",
+        "authors": "Mei Zhou, Xue Yang, Dehong Hu, Xinchen Ren, Shengnan Yuan, Qin Yang, Zonghai Sheng, Shenghong Ju",
+        "url": "https://doi.org/10.1021/acsnano.6c18715",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 8df2feb7-bd44-4cba-929f-d",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Glycosylphosphatidylinositol Anchoring Enhances Angiotensin-Converting Enzyme 2 Incorporation into HIV-1 Virus-Like Particles for Spike Neutralization and mRNA Delivery",
+        "authors": "Yachen Ying, Zhe Sun, Antony K. Chen",
+        "url": "https://doi.org/10.1021/acsnano.6c17482",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d294ea85-47c9-444d-a6d2-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Spatiotemporal Integration of Transmembrane Translocation and Intracellular Processing Drives Dynamic Behaviors in Programmable Artificial Cells",
+        "authors": "Yonghui Qian, Jinyan Zhang, Qixiao Guan, Qien Shi, Jingjing Zhu, Lin Zhang, Jiaqi Li, Fei Wang, Li Mei, Mingqiang Li, Shuo Yang, Stephen Mann, Hongjing Dou",
+        "url": "https://doi.org/10.1021/acsnano.6c18381",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2d1e66f4-713e-4629-a23d-1",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Whole-Body Optoacoustic Tomography Unveils Shape-Directed Organ Targeting Dynamics of Gold Nanostars",
+        "authors": "Rui Zhang, Xosé Luís Deán‐Ben, Roman A. Barmin, Georgios Mavrakis, Eva Remlova, Shataneek Banerjee, Sandeep Kumar Kalva, Sven Thoröe‐Boveleth, Dmitry N. Chigrin, Eva Miriam Buhl, GUO Anqi, Niklas Loth",
+        "url": "https://doi.org/10.1021/acsnano.6c19744",
+        "source": "ACS Nano",
+        "published": "2026-12-24",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 389a8c99-fd84-44da-969c-7",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Reprogramming Tumor Water Metabolism Drives Physical Phenotype Switching to Enable Microwave Sensitization and Antitumor Immunity",
+        "authors": "Zengzhen Chen, Wenna Guo, Qiong Wu, Changhui Fu, Longfei Tan, Xiangling Ren, Xianwei Meng",
+        "url": "https://doi.org/10.1021/acsnano.6c19499",
+        "source": "ACS Nano",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e9059fe7-e604-4e41-8d84-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Mechanically Tailored Mesoscale Structure Reorganization in Perfluorosulfonic Acid Membranes for Enhanced Performance",
+        "authors": "Jingnan Song, Wenkai Zhong, Guillaume Freychet, Wutong Zhao, Siyi Wang, Kai Yang, Xuyang Xie, Bonan Hao, Zaiyu Wang, Ke Liu, Xuefei Wu, Feng Liu, Yongming Zhang",
+        "url": "https://doi.org/10.1021/acsnano.6c18839",
+        "source": "ACS Nano",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9d7bf2df-cbc3-4d99-8695-8",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "A Single-Dose Self-Boosting Vaccine Enabled by Programmable Burst-Release of a Particulate Antigen",
+        "authors": "Lin Zhu, Jinwei Di, Ying Wang, Zhiwei Qiao, Yanlun Shi, Zhiping Li, Yanan Zhai, Yuhua Ran, Chunsheng Gao, Jing Gao",
+        "url": "https://doi.org/10.1021/acsnano.6c19184",
+        "source": "ACS Nano",
+        "published": "2026-12-25",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b212cf53-58a9-462e-96e0-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      }
+    ]
   }
 };
