@@ -723228,5 +723228,249 @@ window.PAPER_DATA = {
         "included": true
       }
     ]
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "generated": "2026-12-29 07:33",
+    "lookback_days": 2.0,
+    "total": 9,
+    "included": 1,
+    "has_raw": true,
+    "fetch_status": {
+      "arxiv:cond-mat.supr-con": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.str-el": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mes-hall": {
+        "count": 0,
+        "error": null
+      },
+      "arxiv:cond-mat.mtrl-sci": {
+        "count": 0,
+        "error": null
+      },
+      "Nature": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nature/rss/current"
+      },
+      "Science": {
+        "count": 0,
+        "error": null
+      },
+      "Science (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "Science Advances (AOP)": {
+        "count": 0,
+        "error": null
+      },
+      "PNAS": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Physics": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nphys/rss/current"
+      },
+      "Nature Materials": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/nmat/rss/current"
+      },
+      "npj Quantum Mater.": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/npjquantmats/rss/current"
+      },
+      "Communications Physics": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/commsphys/rss/current"
+      },
+      "PRL": {
+        "count": 0,
+        "error": null
+      },
+      "PRB": {
+        "count": 0,
+        "error": null
+      },
+      "PRX": {
+        "count": 0,
+        "error": null
+      },
+      "Physical Review Research": {
+        "count": 0,
+        "error": null
+      },
+      "Reviews of Modern Physics": {
+        "count": 0,
+        "error": null
+      },
+      "Nature Communications": {
+        "count": 0,
+        "error": "503 Server Error: Backend is unhealthy for url: https://feeds.nature.com/ncomms/rss/current"
+      },
+      "Small": {
+        "count": 5,
+        "error": null
+      },
+      "Nano Letters": {
+        "count": 0,
+        "error": null
+      },
+      "ACS Nano": {
+        "count": 4,
+        "error": null
+      }
+    },
+    "papers": [
+      {
+        "title": "Colorimetric and Electrochemical Dual‐Mode Detection of Lead Ions Based on Isolated Ni−N4 Sites",
+        "authors": "Yingkun Shi, \nYanli Zhang, \nYi Shen",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77287?af=R",
+        "source": "Small",
+        "published": "2026-12-28",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a09c1a37-4765-4b7c-b0fa-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Manipulating THF Solvation Competition Through Molecularly Engineered Co‐Solvents Toward Stable Interphases for High‐Performance Silicon Anodes",
+        "authors": "Yang Chen, \nRanqin Zhao, \nHaoxuan Liu, \nQingwen Li, \nJinggang Lan, \nAruuhan Bayaguud",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77435?af=R",
+        "source": "Small",
+        "published": "2026-12-27",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1e218b4c-2a43-44e3-849c-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Compressive‐Strained PtPdRh Nanodomains on RhNi Metallene for Efficient Acetate Production From Ethanol Electrolysis",
+        "authors": "Yuning Ma, \nKewei Gao, \nHairui Cai, \nYulong Zhang, \nRan Chen, \nNan Zhang, \nChao Liang, \nShengchun Yang, \nFu‐Min Li",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77451?af=R",
+        "source": "Small",
+        "published": "2026-12-27",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2b666f7a-0d98-4b6b-8a8f-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Structure Potentiality and Defects Design in High‐Entropy Alloys for Electrocatalysis",
+        "authors": "Yiping Zhou, \nJinjin Ban, \nJiajia Li, \nBaihao Ren, \nGuoqin Cao, \nJunhua Hu",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77356?af=R",
+        "source": "Small",
+        "published": "2026-12-27",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0f35559c-57f7-4990-a1e7-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Bulk‐to‐Interface Synergy of Intrinsic Cs‐Amino Zeolite/PVDF Electrolytes Upcycled From Lithium Slag for Dendrite‐Free Lithium Metal Batteries",
+        "authors": "Shilong He, \nShuqi Dai, \nXinyu Zhu, \nWeihao Li, \nFengyu Liu, \nSihao Wei, \nYu shi, \nHengpeng Zhou",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77432?af=R",
+        "source": "Small",
+        "published": "2026-12-27",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e751b3dc-24d6-45a1-8b86-c",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Molecular Precision of Polyoxyl 35 Castor Oil Improves Paclitaxel Tumor Delivery and Therapeutic Efficacy",
+        "authors": "Chengying You, Wenli Wang, Jie Cen, Runjie Li, Qunfu Liu, Bingzhong Huang, Lin Zhang, Bing Shao, Minglong Chen, Jiajia Tan, Jinming Hu, Shiyong Liu",
+        "url": "https://doi.org/10.1021/acsnano.6c19811",
+        "source": "ACS Nano",
+        "published": "2026-12-26",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b631e686-7974-4eae-9c2f-f",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Biodegradable Rod-like Nanocarriers with Superior Rainfastness for Sustainable Agrochemical Delivery",
+        "authors": "Suna Azhdari, Deniz Coban, Bernd Walkenfort, Yuqing Zhang, Cansin Buldum, Philipp Effnert, Hubert Gojżewski, Sara T. Roldan Velasquez, Xiangyu Zhu, André H. Gröschel, Frederik R. Wurm",
+        "url": "https://doi.org/10.1021/acsnano.6c19047",
+        "source": "ACS Nano",
+        "published": "2026-12-26",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9e65e2bd-dae6-4f06-b658-a",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      },
+      {
+        "title": "Spatially Resolved Spin Excitation of an Adsorbed Spin Crossover Complex",
+        "authors": "Behzad Mortezapour, Lydia Adam, Eike Frederik Kuhlemann, Alexander Weismann, Luca M. Carrella, Cyrille Barreteau, Felix Tuczek, Richard L. Berndt",
+        "url": "https://doi.org/10.1021/acsnano.6c17320",
+        "source": "ACS Nano",
+        "published": "2026-12-26",
+        "arxiv_id": null,
+        "is_stm": true,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fccc809c-2f3c-461d-aea5-e",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "（深度解读生成失败）",
+        "included": true
+      },
+      {
+        "title": "Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds",
+        "authors": "Ze-Kai Hou, Jiaojiao Wang, Fenghui Zhu, Leqing Du, Zhaoxiang Ye, Tianxing Zhou, Xiuchao Wang, Shao‐Kai Sun, Qiliang Cai, Jihui Hao, Dingbin Liu, Cai Zhang",
+        "url": "https://doi.org/10.1021/acsnano.6c16855",
+        "source": "ACS Nano",
+        "published": "2026-12-27",
+        "arxiv_id": null,
+        "is_stm": false,
+        "is_premium": false,
+        "score": 0,
+        "score_reason": "Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fd549c66-cc66-4a64-b222-6",
+        "summary_cn": "（AI摘要生成失败）",
+        "abstract_excerpt": "",
+        "deep_analysis": "",
+        "included": false
+      }
+    ]
   }
 };
